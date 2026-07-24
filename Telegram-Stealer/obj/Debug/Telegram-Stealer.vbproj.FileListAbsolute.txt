@@ -1,0 +1,39 @@
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Telegram-Stealer.vbproj.GenerateResource.Cache
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Telegram-Stealer.vbprojResolveAssemblyReference.cache
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro.exe.config
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder_WorldWind_Pro.Form1.resources
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder_WorldWind_Pro.Resources.resources
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.exe
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.xml
+C:\Users\SPD-Tech\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.pdb
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro.exe
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro.pdb
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro.xml
+C:\Users\SPD-Tech\Desktop\Nouveau dossier\Builder WorldWind Pro.exe.config
+C:\Users\SPD-Tech\Desktop\Nouveau dossier\Builder WorldWind Pro.exe
+C:\Users\SPD-Tech\Desktop\Nouveau dossier\Builder WorldWind Pro.pdb
+C:\Users\SPD-Tech\Desktop\Nouveau dossier\Builder WorldWind Pro.xml
+C:\Users\SPD-Tech\Desktop\Nouveau\Nouveau dossier\Builder WorldWind Pro.exe.config
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.exe
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.xml
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.pdb
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.exe.config
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.exe
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.pdb
+C:\Users\SPD-Tech\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.xml
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Telegram-Stealer.vbprojResolveAssemblyReference.cache
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder_WorldWind_Pro.Form1.resources
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder_WorldWind_Pro.Resources.resources
+C:\Users\SPD-Tech\Desktop\Nouveau\Telegram-Stealer\Telegram-Stealer\obj\Debug\Telegram-Stealer.vbproj.GenerateResource.Cache
+C:\Users\SPD-Tech\Builder WorldWind Pro\Builder WorldWind Pro.exe.config
+C:\Users\ECS\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.exe.config
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.exe
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.xml
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder WorldWind Pro.pdb
+C:\Users\ECS\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.exe
+C:\Users\ECS\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.pdb
+C:\Users\ECS\Desktop\Builder WorldWind Pro\Builder WorldWind Pro.xml
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Telegram-Stealer.vbprojResolveAssemblyReference.cache
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder_WorldWind_Pro.Form1.resources
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Builder_WorldWind_Pro.Resources.resources
+C:\Users\ECS\Desktop\Telegram-Stealer\Telegram-Stealer\obj\Debug\Telegram-Stealer.vbproj.GenerateResource.Cache
